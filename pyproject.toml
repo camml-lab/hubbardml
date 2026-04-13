@@ -27,7 +27,7 @@ keywords = ["machine learning", "equivariant", "electronic structure"]
 requires-python = ">=3.7"
 dependencies = [
     "ase",
-    "e3nn>=0.5.1",
+    "e3nn>=0.6.0",
     "e3psi~=0.3",
     "hydra-core",
     "matplotlib",
